@@ -1,0 +1,30 @@
+Name: Mohamed Al-Rashid
+Age: 24
+Location: Cairo, Egypt
+Email: mohamed@email.com
+ 
+SKILLS:
+- Python programming
+- AI and Machine Learning
+- FastAPI (building web APIs)
+- LLM integration (Groq, LangChain)
+- Chatbot development
+- REST APIs
+ 
+PROJECTS:
+- Built a chatbot with memory using Groq and Python
+- Built a REST API using FastAPI
+- Built a RAG system that answers questions from documents
+ 
+EXPERIENCE:
+- 1 year of self-taught Python programming
+- 6 months of AI/LLM development
+- Freelance developer looking for remote work opportunities
+ 
+LANGUAGES:
+- Arabic (native)
+- English (intermediate)
+ 
+GOAL:
+Mohamed wants to work abroad or remotely as an AI freelancer.
+He is currently learning to build AI-powered applications.
